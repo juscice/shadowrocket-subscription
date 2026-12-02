@@ -982,19 +982,19 @@
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.json.js",
       "status": "ok",
-      "sha256": "edddddb4948fe54e587aaf30dfabbfcbe2139b39575aa2f30b65c705f5dc1692",
+      "sha256": "bf2d842b7fb9fe0a4a979abc2be1fb712a80daf1a8e5b41fcb8446c22ab1ba51",
       "path": "upstream/scripts/9d12fa5caa421a52624d.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.request.js",
       "status": "ok",
-      "sha256": "8e183a738f1e3364f9e20e018d068e095f8a0f1cf2f26c5eeb57bc31534c1c78",
+      "sha256": "7428d31853ac570fe4c93d34ee5c82130c594d9f5979e254691dbfd4453d98fe",
       "path": "upstream/scripts/313f536cb88bf95428f2.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.response.js",
       "status": "ok",
-      "sha256": "4f5ec0551093012f55f5b37345c735a2bc66f3edd3ef80e933f75e22b066161f",
+      "sha256": "2e33d2836e58ddb2d48377e19910c5e20dfd3351ff53486e5b7e53359d6dd1cd",
       "path": "upstream/scripts/c2465ab207f715a4f7e2.js"
     },
     {
@@ -1270,7 +1270,7 @@
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
       "status": "ok",
-      "sha256": "ac80d562be6f1892c831824c85eb06f2a44521c8a7e240bdac44ec01e736906c",
+      "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
       "path": "upstream/scripts/806c7be05c2b8c0a7b0d.js"
     },
     {
