@@ -43,8 +43,8 @@
       "removed": 22
     },
     "ai": {
-      "input": 453,
-      "kept": 411,
+      "input": 455,
+      "kept": 413,
       "removed": 42
     },
     "google": {
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "ecc5cc5b87e46f1104c4dbd28c896bd490a0619e957afed8ddfe0781920afa61",
+      "sha256": "63beab182d1dc499a6ab81e2d8663adc57e2f8b33376bdac1496b7bc10904f60",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
@@ -982,19 +982,19 @@
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.json.js",
       "status": "ok",
-      "sha256": "b4ebd1b9e77ad240b9b24a95d5a77b5f408607247bbe152d41ef95da076a2026",
+      "sha256": "1a57a0b422117d3c4e92ae28165dc8d2fe3a3bbd7a6f8e49d32c22c9c03e3b36",
       "path": "upstream/scripts/9d12fa5caa421a52624d.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.request.js",
       "status": "ok",
-      "sha256": "ba4d79d9ed5ceebe805092948b3d5409a2a0f99b46c51f0e92f4484452aff47f",
+      "sha256": "4441bd3086df551fd34c61598a8a1446363387101dd7c6b8071317ecb3a6a229",
       "path": "upstream/scripts/313f536cb88bf95428f2.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.response.js",
       "status": "ok",
-      "sha256": "d82925dc530d6d967ac4b5b157ea1d1a249bd3fde9bf93e05886ffb584d2583f",
+      "sha256": "ad3d914c36781d9e0657019d48a48a5c1ad06f0acf992bdba3ac2511cc4942e2",
       "path": "upstream/scripts/c2465ab207f715a4f7e2.js"
     },
     {
