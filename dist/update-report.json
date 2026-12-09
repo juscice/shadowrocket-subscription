@@ -243,14 +243,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json",
-      "status": "ok",
-      "sha256": "4db327264945d64ea37b50115e1af9563f17cd81048732a2525b0c5953f2bb97",
+      "status": "fallback",
+      "error": "HTTP Error 404: Not Found",
       "path": "upstream/resources/4c4c1af80d7533b7a9c5.json"
     },
     {
       "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
-      "status": "ok",
-      "sha256": "b729d3f27bcb4992b7dc8d82ef7563af7b2a1380976f55975166f68defe3c393",
+      "status": "fallback",
+      "error": "HTTP Error 404: Not Found",
       "path": "upstream/scripts/9f029b3f48e034516e2f.js"
     },
     {
