@@ -38,8 +38,8 @@
       "removed": 0
     },
     "broker": {
-      "input": 170,
-      "kept": 148,
+      "input": 172,
+      "kept": 150,
       "removed": 22
     },
     "ai": {
@@ -136,7 +136,7 @@
     {
       "url": "https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/main/HK_Broker.list",
       "status": "ok",
-      "sha256": "8ab40480d0438c6ffd294ad62bdbf286174ee972430cee52aa0122f1db6f1174",
+      "sha256": "817b48abf2b9920272a61425be9ba6f44c361b17e382c2cc6fa4238edbc2ab7f",
       "path": "upstream/routing/c775058f07dc21a44033.list"
     },
     {
