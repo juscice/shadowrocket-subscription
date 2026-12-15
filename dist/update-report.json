@@ -43,8 +43,8 @@
       "removed": 22
     },
     "ai": {
-      "input": 461,
-      "kept": 419,
+      "input": 474,
+      "kept": 432,
       "removed": 42
     },
     "google": {
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "45ffea77b8f87ecab292c677fcdc68c5c89fe1cb8944f8fd65055c1f6edca45d",
+      "sha256": "7177b234d911bb9a974f37c1907be095719d2993ef926a04d0f100462d195181",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
