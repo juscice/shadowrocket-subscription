@@ -988,19 +988,19 @@
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.request.js",
       "status": "ok",
-      "sha256": "7c0ae819cee7749888e99e82b15de89d7a0f98788f3df97459d1a8ae6706c2d9",
+      "sha256": "7c5609789b22ed1fac85c49a0409171629a1579f82275fb99dc6c02f8e90b66d",
       "path": "upstream/scripts/313f536cb88bf95428f2.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/bilibili.protobuf.response.js",
       "status": "ok",
-      "sha256": "0a850550c7bea5c6b34bcb4cbe3fa8beb268e0ae6815494877850693a965d33e",
+      "sha256": "514e38cc1836728047bd79f2f03cff45aa27a13fa6bfe3c1b6f08b0b8bb92509",
       "path": "upstream/scripts/c2465ab207f715a4f7e2.js"
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/dist/webpage.bilibili.js",
       "status": "ok",
-      "sha256": "567a7d8aa7aafb7256641009222686ec1c2e21a629ac583a0ac677845e0186a0",
+      "sha256": "6c66c87791774bd74b8945511a5986cbc401980b1cebb550c7fb144f81b76165",
       "path": "upstream/scripts/f584131bfb02405f051e.js"
     },
     {
