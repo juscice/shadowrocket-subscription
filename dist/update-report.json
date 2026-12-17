@@ -43,14 +43,14 @@
       "removed": 22
     },
     "ai": {
-      "input": 474,
-      "kept": 432,
+      "input": 475,
+      "kept": 433,
       "removed": 42
     },
     "google": {
-      "input": 1864,
-      "kept": 737,
-      "removed": 1127
+      "input": 1873,
+      "kept": 738,
+      "removed": 1135
     },
     "apple": {
       "input": 52,
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "7177b234d911bb9a974f37c1907be095719d2993ef926a04d0f100462d195181",
+      "sha256": "7abcb59e55cbd01220142f9ea9dd2ae9590e8d6ee56043b5586f46063648efe2",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
@@ -160,7 +160,7 @@
     {
       "url": "https://yfamilys.com/rule/Google.list",
       "status": "ok",
-      "sha256": "a26fd693f77ef9c755bc7903e95c3896875a5b6e6930b05315aa7660e9d3d044",
+      "sha256": "d184cbd4165f5ca44359db23c2816195c4d8e0e51b89d23f88c4e41a1030a3e8",
       "path": "upstream/routing/a15d5e3af5b8341a5f14.list"
     },
     {
