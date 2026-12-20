@@ -213,8 +213,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/98kevinxiao/javascript/main/taopiaopiao.js",
-      "status": "ok",
-      "sha256": "b995f3c7347ca571d0564ebca767f1cf8daf556b3e8759f261548b6597d10c4e",
+      "status": "fallback",
+      "error": "HTTP Error 404: Not Found",
       "path": "upstream/scripts/7725e14737154372e4d7.js"
     },
     {
