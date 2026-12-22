@@ -43,9 +43,9 @@
       "removed": 22
     },
     "ai": {
-      "input": 476,
-      "kept": 434,
-      "removed": 42
+      "input": 633,
+      "kept": 589,
+      "removed": 44
     },
     "google": {
       "input": 1878,
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "104282470c5fdbfaf2b44436c482e81ea56fa9c1b497e36ded022b65415ab400",
+      "sha256": "ea7ae0cf87befbccbc87145c4da9901c130b03de7d74021328103a1b419f89b3",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
@@ -1270,7 +1270,7 @@
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
       "status": "ok",
-      "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
+      "sha256": "55a130b6c1ec2520d464a3dcfe92b788cb88950a507f814bb1a3d1ee0877889f",
       "path": "upstream/scripts/806c7be05c2b8c0a7b0d.js"
     },
     {
