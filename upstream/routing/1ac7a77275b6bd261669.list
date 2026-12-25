@@ -1,18 +1,25 @@
-# > Apple Intelligence / Siri / Search / Geo
-# Official core endpoints: https://support.apple.com/101555
-# Extended endpoints keep Apple AI region checks and relay bootstrap on one exit
-DOMAIN,guzzoni.apple.com
+# > Apple Intelligence / Private Cloud Compute / Geo
+# https://support.apple.com/101555 | https://github.com/Kianuni/AppleFlow
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask-api.icloud.com
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
-DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN,api-siri-prod.apple.com
+DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN,mask-api.fe2.apple-dns.net
+DOMAIN,mask.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN-SUFFIX,app.apple.com
+DOMAIN,apple-carry-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
 
 # > ChatGPT
 DOMAIN-SUFFIX,chat.com
@@ -24,7 +31,8 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN,api.statsig.com
 DOMAIN,api-iam.intercom.io
-DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaiapi-site.azureedge.net
