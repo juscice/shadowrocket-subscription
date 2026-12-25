@@ -48,9 +48,9 @@
       "removed": 40
     },
     "google": {
-      "input": 1965,
+      "input": 1961,
       "kept": 762,
-      "removed": 1203
+      "removed": 1199
     },
     "apple": {
       "input": 52,
@@ -81,8 +81,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/GitHub/GitHub.list",
-      "status": "ok",
-      "sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/routing/92a3ee8c827a17e2e4e5.list"
     },
     {
@@ -141,8 +141,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/main/AI.list",
-      "status": "ok",
-      "sha256": "04e07578e6f5bcc3f65901aa76e15d9b63d1addae42b0926873d6e1572a2ba39",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/routing/1ac7a77275b6bd261669.list"
     },
     {
@@ -160,7 +160,7 @@
     {
       "url": "https://yfamilys.com/rule/Google.list",
       "status": "ok",
-      "sha256": "9b476d3f8c3d103692ecc2c9608e9767acc4ad72502b880e7071857164472c62",
+      "sha256": "f1506a82b564aefc150b3afb87802efbd4b754d2441d4d792eb9f1b1c6995de4",
       "path": "upstream/routing/a15d5e3af5b8341a5f14.list"
     },
     {
@@ -219,8 +219,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/Alex0510/Eric/master/surge/Script/ydybj.js",
-      "status": "ok",
-      "sha256": "d2082cca01efea4088d3f31f017c1951582ce3595ca200c0031b2903e7ddddfb",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/95cb34f19dc99d7f5feb.js"
     },
     {
@@ -273,8 +273,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/Marol62926/MarScrpt/main/naiyou.js",
-      "status": "ok",
-      "sha256": "cd5c6a4fd19b3889c56cf01c50e67260b9997d84138be4cf2c008d2202d3b641",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a23d8ab44063b61048f5.js"
     },
     {
@@ -303,14 +303,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/CamScanner.js",
-      "status": "ok",
-      "sha256": "95ecdbed477540cfd4eacd1f7f2f79eb8c4736912c64967c1dde40148bd1024a",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/19e854a6a76d625afcc2.js"
     },
     {
       "url": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/PicsArt.js",
-      "status": "ok",
-      "sha256": "e470b8fea2d9117782d32f39024e8e7eff48fb43a111300be62da8980896793d",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/30c16017fc2e94f11e2f.js"
     },
     {
@@ -357,14 +357,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/qq-news.js",
-      "status": "ok",
-      "sha256": "98b921f278eae3f4d99751a35c2b0c867b9716bd20713da14859f4033f8c7394",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a4ac231868fb4ed36a78.js"
     },
     {
       "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
-      "status": "ok",
-      "sha256": "41cf1074770cdef3948baa12ff4a8db9045d1cac888714c8b7e69909eb531bc9",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/02086290c7c6ac68abb2.js"
     },
     {
@@ -381,14 +381,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/123pan.js",
-      "status": "ok",
-      "sha256": "bde5bed66b502a330e67725183fc28a7ad5d3da74fcb20067b8c9013cd21f1aa",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/77f5c7f38d834a25abfe.js"
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/555Ad.js",
-      "status": "ok",
-      "sha256": "24e580861f900fb775adb4cbbd106ef46d946c7f47db132e3036ee29d90d2dec",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/ba7faf969de23835d9b4.js"
     },
     {
@@ -399,8 +399,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/amdc.js",
-      "status": "ok",
-      "sha256": "8217f2150f8d12ae04d2c49b5da0a838e83f4de68b34df71c2da16cc1267898f",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/59bc07629515c6c20f89.js"
     },
     {
@@ -423,8 +423,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/cainiao_json.js",
-      "status": "ok",
-      "sha256": "508701b04e3289d37d9baa649dce8a317329b21ebd4433872dc7906866bcdd5c",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/77bfde4548811d9394c3.js"
     },
     {
@@ -453,8 +453,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/hanglvzongheng.js",
-      "status": "ok",
-      "sha256": "24173b13433fc3c46b29577301c044425b1159f24f6fe577eef9a8227120f201",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/44adbe9daebd73240367.js"
     },
     {
@@ -465,8 +465,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/ithome.js",
-      "status": "ok",
-      "sha256": "e8e1210c6a10d98258e56821267bcc2c66455633765263acb3d3ff423d254ece",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/0c5488383ee39734b850.js"
     },
     {
@@ -519,20 +519,20 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/smzdm_json.js",
-      "status": "ok",
-      "sha256": "cbcabf770447117a66358314950a4233448eeb86274ccfb96d148294d327eece",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/d6afa51e04361817e029.js"
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/stay.js",
-      "status": "ok",
-      "sha256": "7f4a7b8170640d7479f0e0d9124dc29ee8764e5260ff39d1b67394c16294a147",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/172b465b7b8acde998bb.js"
     },
     {
       "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/weibo_json.js",
-      "status": "ok",
-      "sha256": "1714a128eb1e2cc5c333e93bd66c860cbaa6a76bae0a3c9d15d5138fcd30b151",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/0a322062712d70929c49.js"
     },
     {
@@ -603,8 +603,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/deezertidal/private/main/lifeindex.js",
-      "status": "ok",
-      "sha256": "abcdf2e449aa08ca5bfbae687cb688d95b9d674966dc0590fc67be00de0c81ac",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/04563302a40c296edca2.js"
     },
     {
@@ -621,8 +621,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/deezertidal/private/main/qm.js",
-      "status": "ok",
-      "sha256": "4c2fcf61cc441ce3d4941633dae676dc6810803a23e051f7a09129d680df5a4f",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/d24211fa584b0caf9160.js"
     },
     {
@@ -639,8 +639,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/deezertidal/private/main/tv.js",
-      "status": "ok",
-      "sha256": "b34501db3400a155f0be494c884bc3d93a5c83ee9819b3a437e134f6031441ae",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/0cf973b357f293e9af6c.js"
     },
     {
@@ -675,20 +675,20 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js",
-      "status": "ok",
-      "sha256": "187189b01bd11dbd3fa992428facf680e73f26e5267cfe45dc24f53b788d9215",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/86a5c2c779ec62014e57.js"
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js",
-      "status": "ok",
-      "sha256": "a388141caa03a22decbe518fbdd670c806f0893a540daed142c9b0ba37636bd3",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a5bda7e38c3ee7449f88.js"
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js",
-      "status": "ok",
-      "sha256": "c6cd92e41ccc24cda6fbadcc3cefb1538294353ad809c40855cb1224f8bf2a6a",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/7654a8c5b4a7402f5c3b.js"
     },
     {
@@ -699,8 +699,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js",
-      "status": "ok",
-      "sha256": "26b1b805a73f0c4992e4b92025e09e5e3df18dd99f761ff690df925a323ad694",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/0906e7b6f8e0035ff32f.js"
     },
     {
@@ -717,8 +717,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cainiao/cainiao.js",
-      "status": "ok",
-      "sha256": "76fe899db1e045aaff2d71d6ff3c58cb665bac52a5996ff20e56079a02a6451c",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/05f68b57c8c159664749.js"
     },
     {
@@ -777,8 +777,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js",
-      "status": "ok",
-      "sha256": "afa7249bf854abe582d6c6b73e0297d24a8ee2221db0982c8cb4ce90bb0d4872",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/b413e8b3735899cf485c.js"
     },
     {
@@ -789,8 +789,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/keep.js",
-      "status": "ok",
-      "sha256": "4efaba25017ff63e2e39e7fa55fac425e38262576bb31fe487b98ce5fce37f92",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/101b360ee977d0113360.js"
     },
     {
@@ -807,8 +807,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lvtusuishenting/ltsst-ad.js",
-      "status": "ok",
-      "sha256": "d056e2f2ecb0a48ce09e324e7c5296b8e4fe54b0fbad0c68173bbd7717f3da49",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/733ffc3b95115e5acba9.js"
     },
     {
@@ -867,14 +867,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/Smzdm.js",
-      "status": "ok",
-      "sha256": "611b9fa8cb1022622d1df9a2952b0f0fa1a001069b5666cce7e09b87dbec8dff",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/1ca6ef134b1be9f2af8f.js"
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/smzdm_ads.js",
-      "status": "ok",
-      "sha256": "8e8b27474b277b334b1b37b14b412330485140b0df1cb77112f66fa043c550db",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/2d477c4af29cb5eecf6a.js"
     },
     {
@@ -891,8 +891,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js",
-      "status": "ok",
-      "sha256": "90adc7374f0c9a62b25bbea2027570e2c08002130bca22d909607fcfca642c70",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/c039fffc8a49b3bd1ab2.js"
     },
     {
@@ -915,8 +915,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaohongshu/xiaohongshu.js",
-      "status": "ok",
-      "sha256": "318d89bce1117edb26a93b383804e195649ec4674a04efa9e3ddb4ef7f34b498",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/9a7093802c169f62b466.js"
     },
     {
@@ -939,8 +939,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhangshanggongjiao.js",
-      "status": "ok",
-      "sha256": "ee4e5a1ee5ce0817e0787578f7dd47874c65e9bd02bfda4b27527d4f6d59a44c",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/bfec7c5588dc4bbac5c2.js"
     },
     {
@@ -957,8 +957,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/irenemsIrenes/profiles/master/Quantumult/X/js/people-news.js",
-      "status": "ok",
-      "sha256": "f90d6b9dfb8d741aaf94ce07048d985fd458ffdeccb7d3f6e113b55c4f6bbf66",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/cc2345dacff8800058be.js"
     },
     {
@@ -969,8 +969,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js",
-      "status": "ok",
-      "sha256": "676fe92784297b1ec93e0dc128597af3e38f42e9a37772cbdb9bda4ab9eed3dd",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/53e7438651b1e488043d.js"
     },
     {
@@ -1023,20 +1023,20 @@
     },
     {
       "url": "https://raw.githubusercontent.com/litieyin/AD_VIP/main/Script/photoshop.js",
-      "status": "ok",
-      "sha256": "28fd6ddd275b70a0496cc104d707da951fae6d3c342d863da234b769dee66326",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/9e70d4743905a471d843.js"
     },
     {
       "url": "https://raw.githubusercontent.com/yichahucha/surge/master/nf_rating.js",
-      "status": "ok",
-      "sha256": "1c79eae76d42dd3441de7ad27e6aab7bcebc59485e7a73841accb66ba95d595f",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/8d5920799482cdcf84b6.js"
     },
     {
       "url": "https://raw.githubusercontent.com/yichahucha/surge/master/nf_rating_season.js",
-      "status": "ok",
-      "sha256": "a9feef33f8b3fe396a348f605837e67f89a2882934a7e8cfc14c69a54d1a2a5f",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a4307539f195f14553a3.js"
     },
     {
@@ -1047,8 +1047,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js",
-      "status": "ok",
-      "sha256": "79098ac4d2eb7932c9b2b45ac7891469703626855e5d13ab4374af52cc48983e",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/6d1ee8efe017b7c03876.js"
     },
     {
@@ -1077,8 +1077,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/163music.js",
-      "status": "ok",
-      "sha256": "b11b7957e54b6094b97e3569263f7a08418e089cf0b54e84dfc646f5a117870f",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/acc5f4890f34bdda5e36.js"
     },
     {
@@ -1089,8 +1089,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/360cam.js",
-      "status": "ok",
-      "sha256": "2ad42f90118d504cdad800e0ba168383a59b47a07e6a77b19c7f80dd2fc42132",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/93f7e026fe4152c6d817.js"
     },
     {
@@ -1125,8 +1125,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/alicdn.js",
-      "status": "ok",
-      "sha256": "e6ff8a29a82508abff43eab1e85c7d518002c6d810f5458d1b78a8219fc4cdcf",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a1536927e11e0b568bdd.js"
     },
     {
@@ -1191,8 +1191,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/cntv.js",
-      "status": "ok",
-      "sha256": "a5242876770cd4c151435f687e98bf58dcf75fe8cad9e7f256ec26f019fb7c1b",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/87119b51bccf2fd6dc12.js"
     },
     {
@@ -1203,8 +1203,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/cotti.js",
-      "status": "ok",
-      "sha256": "575593d5523fc66931ec7247a5550223565207fdfcff45684fe59e5cdb0471ac",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/427cf79c7ad961827cc4.js"
     },
     {
@@ -1221,8 +1221,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/didi.js",
-      "status": "ok",
-      "sha256": "c331b141e451cf11d6c261a2dc9e791d595f0f084ab1987e3525c992e8ef2cc7",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/22bc7f4aecf6ba63c605.js"
     },
     {
@@ -1263,8 +1263,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js",
-      "status": "ok",
-      "sha256": "9e48b618be78330bbcd1d29e56bc5a407414d12a03a158a4d559f7857c74b976",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/db81e1e426a23b3fc248.js"
     },
     {
@@ -1341,14 +1341,14 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mcloud.js",
-      "status": "ok",
-      "sha256": "d638c69d0919b47a0e3ecce2da6a31f1fc7d0d1fe1f2436139400870c5fb1146",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/a630b147a11b96a72439.js"
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js",
-      "status": "ok",
-      "sha256": "f50cef7a5f3b3e3179f9c5a93f2ab937dd72d83ca4dc2c9e8a66937c38e3e9ab",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/89816a29460471fafce9.js"
     },
     {
@@ -1395,8 +1395,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ppx.js",
-      "status": "ok",
-      "sha256": "e1865cce18122c4c1e358ebedc07303e27ff177c1e1355c7a339dafe50bbddc4",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/2aa1f7a9610939e8de0c.js"
     },
     {
@@ -1431,8 +1431,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/sdb.js",
-      "status": "ok",
-      "sha256": "2091282d76cb5827fbfb85553b687d79b36af2e76e767acb9c9faf0db2c272fb",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/841e20cb0c1951907b0a.js"
     },
     {
@@ -1461,8 +1461,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/sptcc.js",
-      "status": "ok",
-      "sha256": "b6481dc59daaf4766a33e2924ec5581f22f28d6ca3821a7322356ea990e3ce2d",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/322baae8fefda8ee2bda.js"
     },
     {
@@ -1491,8 +1491,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/umetrip.js",
-      "status": "ok",
-      "sha256": "64db067778acd1818e8eb82ee73fe1f82ea300cf91c5479276b4d44e87a4cfa1",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/1fb9bfc7ced2c0d2dfe6.js"
     },
     {
@@ -1521,8 +1521,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/xiaoheihe.js",
-      "status": "ok",
-      "sha256": "97bf3ee31b593c9d3f3faff7177d69e93e7cb20094e4683a443edb369cd6a93c",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/2974c9294243f473a1f0.js"
     },
     {
@@ -1533,8 +1533,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/xmly.js",
-      "status": "ok",
-      "sha256": "bbbfae45741a2db6367a873ca888e137674beb000154e1cec4da60ec11e5d8af",
+      "status": "fallback",
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "path": "upstream/scripts/5e8ffb57a71c0438f706.js"
     },
     {
