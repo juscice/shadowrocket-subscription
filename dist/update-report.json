@@ -48,9 +48,9 @@
       "removed": 42
     },
     "google": {
-      "input": 1961,
+      "input": 1964,
       "kept": 762,
-      "removed": 1199
+      "removed": 1202
     },
     "apple": {
       "input": 52,
@@ -160,7 +160,7 @@
     {
       "url": "https://yfamilys.com/rule/Google.list",
       "status": "ok",
-      "sha256": "f1506a82b564aefc150b3afb87802efbd4b754d2441d4d792eb9f1b1c6995de4",
+      "sha256": "5c263c2a38585ec8e92412d900ee580c7a6f93b2e544a926b4c10c7474ea8c9f",
       "path": "upstream/routing/a15d5e3af5b8341a5f14.list"
     },
     {
