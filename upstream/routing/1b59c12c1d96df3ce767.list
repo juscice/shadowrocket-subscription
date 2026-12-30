@@ -295,6 +295,9 @@ DOMAIN-SUFFIX,flova.ai
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -347,6 +350,7 @@ DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
@@ -762,6 +766,7 @@ DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
 DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
 DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,voyageai.com
