@@ -43,8 +43,8 @@
       "removed": 22
     },
     "ai": {
-      "input": 904,
-      "kept": 862,
+      "input": 941,
+      "kept": 899,
       "removed": 42
     },
     "google": {
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "76cd2671b196159da75713a1b94dc1a22cc259aa7a40f32ccc54520ecd8ddf82",
+      "sha256": "c79128e4e11d38cdd7c2e00933014f03d883bcfde61e5d7325396c8d703507d2",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
@@ -1618,7 +1618,7 @@
     {
       "url": "https://yfamilys.com/rule/Blizzard.list",
       "status": "ok",
-      "sha256": "6f36a137c5ed9d74a86b58cb73f757081f3d8867387728b98f14288549acb781",
+      "sha256": "19f1e16da153e1f2a8eb7503be6ade58f3ca1bd4f0f666f8a8ac682a151918f3",
       "path": "upstream/rules/9f710e264d419fa041ed.list"
     },
     {
@@ -1738,7 +1738,7 @@
     {
       "url": "https://yfamilys.com/rule/Twitter.list",
       "status": "ok",
-      "sha256": "35b1ad6037a9a34877132631bf5b8ca64f65f07c731a36059931c50f9dd262f7",
+      "sha256": "d8e66bfc4816fc178a9a7557b180afe3aa3b8e30550d326b8774e0db2b757360",
       "path": "upstream/rules/68a7d71fcac8499c0563.list"
     },
     {
