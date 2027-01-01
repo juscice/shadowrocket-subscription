@@ -273,6 +273,7 @@ DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,ads.gmodules.com
 DOMAIN-SUFFIX,ads.google.cn
 DOMAIN-SUFFIX,ads.google.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscaspion.appspot.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsense.google.cn
@@ -843,6 +844,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com

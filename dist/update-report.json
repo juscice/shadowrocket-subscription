@@ -43,13 +43,13 @@
       "removed": 22
     },
     "ai": {
-      "input": 941,
-      "kept": 899,
+      "input": 940,
+      "kept": 898,
       "removed": 42
     },
     "google": {
-      "input": 1967,
-      "kept": 762,
+      "input": 1969,
+      "kept": 764,
       "removed": 1205
     },
     "apple": {
@@ -148,7 +148,7 @@
     {
       "url": "https://yfamilys.com/rule/ai.list",
       "status": "ok",
-      "sha256": "c79128e4e11d38cdd7c2e00933014f03d883bcfde61e5d7325396c8d703507d2",
+      "sha256": "f1a3d32b70b115b357aa8e8cc275d7cb20fe1496ec90399e516a14f9e062ac6d",
       "path": "upstream/routing/1b59c12c1d96df3ce767.list"
     },
     {
@@ -160,7 +160,7 @@
     {
       "url": "https://yfamilys.com/rule/Google.list",
       "status": "ok",
-      "sha256": "24e2314334d70affbdcb10d25755d206c8698f674548f9fe71452ba5dfc9f9eb",
+      "sha256": "31776a0b53b7b1825bf9d77c80673738e97d59f3db10b3d3c05a5a4f5bedecbd",
       "path": "upstream/routing/a15d5e3af5b8341a5f14.list"
     },
     {
@@ -1600,7 +1600,7 @@
     {
       "url": "https://yfamilys.com/rule/ASN-CN.list",
       "status": "ok",
-      "sha256": "72877a4b97dce6d51c542e849d4e971e524d5cb5e37e7c0385fa6c991a45d3bc",
+      "sha256": "ec712a58b029f5b2ee4429b7255b80de12366dc2e929c64080072106299b69c6",
       "path": "upstream/rules/95b0870ed5c17814801e.list"
     },
     {
